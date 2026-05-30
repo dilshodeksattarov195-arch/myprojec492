@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionfetch",
+        "uuid": 4775844,
+        "checksum": "ymzvun"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
